@@ -16,6 +16,7 @@ use App\Models\Stock_location;
 use App\Models\Supplier;
 use Tests\Support\DatabaseBootstrapTrait;
 use Tests\Support\EmployeeFixtureTrait;
+use Tests\Support\ItemFixtureTrait;
 
 class ItemsControllerTest extends CIUnitTestCase
 {
@@ -23,6 +24,7 @@ class ItemsControllerTest extends CIUnitTestCase
     use DatabaseBootstrapTrait;
     use FeatureTestTrait;
     use EmployeeFixtureTrait;
+    use ItemFixtureTrait;
 
     protected $migrate = true;
     protected $migrateOnce = true;
